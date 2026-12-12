@@ -1,0 +1,16 @@
+medium,device,users,buyers,conversion_pct,revenue_usd
+(data deleted),desktop,4357,343,7.87,36127
+(data deleted),mobile,2936,218,7.43,22537
+referral,mobile,16858,382,2.27,32591
+referral,desktop,24701,541,2.19,49495
+(none),mobile,25072,393,1.57,30846
+(none),desktop,37069,571,1.54,42427
+(none),tablet,1415,21,1.48,1482
+organic,mobile,39268,558,1.42,43644
+organic,tablet,2214,28,1.26,1689
+organic,desktop,57177,692,1.21,51331
+cpc,desktop,7837,92,1.17,7886
+<Other>,mobile,17765,200,1.13,13922
+cpc,mobile,5249,58,1.10,4416
+<Other>,desktop,25788,275,1.07,20383
+<Other>,tablet,1037,11,1.06,481
